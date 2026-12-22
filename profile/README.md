@@ -35,6 +35,19 @@
 
 ---
 
+## حمایت از مسیر ساخت ابزارهای رایگان
+
+> [!TIP]
+> اگر از اپلیکیشن‌ها، نرم‌افزارها یا ربات‌هایی که ساختم استفاده کردی و برات کاربردی بودن، یک حمایت کوچیک کمک می‌کنه سرورها سر پا بمونن و انرژی بیشتری برای آپدیت و ساخت پروژه‌های جدید بذارم. حتی یک استار روی ریپوها هم خیلی دلگرمی می‌ده!
+
+<div align="center">
+  <a href="https://daramet.com/Aliziaee1382">
+    <img src="https://img.shields.io/badge/حمایت%20مالی%20در%20دارامت-Buy%20Me%20a%20Coffee-f97316?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Donate on Daramet" />
+  </a>
+</div>
+
+---
+
 ## راه‌های ارتباطی و لینک‌ها
 
 <div align="center">
