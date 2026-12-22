@@ -1,5 +1,7 @@
-[https://img.shields.io/badge/STATUS-DO%20NOT%20USE-dc2626?style=for-the-badge]
-[https://img.shields.io/badge/TEST%20ONLY-UNMAINTAINED-f59e0b?style=for-the-badge]
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-DO%20NOT%20USE-dc2626?style=for-the-badge" alt="Status: Do Not Use" />
+  <img src="https://img.shields.io/badge/TEST%20ONLY-UNMAINTAINED-f59e0b?style=for-the-badge" alt="Test Only: Unmaintained" />
+</p>
 
 > [!CAUTION]
 > **هشدار جدی پیش از استفاده یا نصب**
