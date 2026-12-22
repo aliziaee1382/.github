@@ -42,7 +42,7 @@
 
 <div align="center">
   <a href="https://daramet.com/Aliziaee1382">
-    <img src="https://img.shields.io/badge/حمایت%20مالی%20در%20دارامت-Buy%20Me%20a%20Coffee-f97316?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Donate on Daramet" />
+    <img src="https://img.shields.io/badge/Daramet-Support%20My%20Work-f97316?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Support on Daramet" />
   </a>
 </div>
 
