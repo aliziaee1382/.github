@@ -1,21 +1,62 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-DO%20NOT%20USE-dc2626?style=for-the-badge" alt="Status: Do Not Use" />
-  <img src="https://img.shields.io/badge/TEST%20ONLY-UNMAINTAINED-f59e0b?style=for-the-badge" alt="Test Only: Unmaintained" />
-</p>
+<div align="center">
 
-> [!CAUTION]
-> **هشدار جدی پیش از استفاده یا نصب**
->
-> این مخزن صرفاً یک **پروژه آزمایشی و تستی** است، هیچ پشتیبانی یا نگهداری فعالی ندارد و ممکن است شامل کدهای ناقص، ناپایدار یا ناامن باشد. **اکیداً توصیه می‌شود این پروژه را روی سیستم شخصی یا سرور اصلی خود نصب و اجرا نکنید.**
+  # سلام، من علی هستم
+  ### توسعه‌دهنده اپلیکیشن، نرم‌افزارهای دسکتاپ، وب و ربات‌های تلگرام
+
+  <p>
+    <img src="https://img.shields.io/badge/Apps-Mobile%20%26%20Desktop-2563eb?style=for-the-badge" alt="Apps" />
+    <img src="https://img.shields.io/badge/Web-Full--Stack-0f766e?style=for-the-badge" alt="Web" />
+    <img src="https://img.shields.io/badge/Bots-Telegram%20Automation-7c3aed?style=for-the-badge" alt="Bots" />
+  </p>
+
+</div>
 
 ---
 
-## وضعیت پروژه
+## درباره من
 
-- **نوع مخزن:** آزمایشی / آرشیو تستی
-- **پشتیبانی:** متوقف شده (Deprecated / Unmaintained)
-- **تضمین امنیت یا عملکرد:** هیچ تضمینی وجود ندارد
+علاقه‌مند به ساخت ابزارهای کاربردی، سریع و خوش‌دست هستم؛ از اپلیکیشن‌های پخش و دانلود رسانه گرفته تا نرم‌افزارهای دسکتاپ، وب‌سایت‌های اختصاصی و ربات‌های خودکارسازی تلگرام.
 
-## سلب مسئولیت (Disclaimer)
+---
 
-اجرای کدهای موجود در این مخزن، نصب وابستگی‌های آن، یا استفاده از خروجی‌های آن تماماً بر عهده خود کاربر است. توسعه‌دهنده هیچ مسئولیتی در قبال خطاهای سیستمی، تداخل فایل‌ها، آسیب‌های احتمالی یا مشکلات امنیتی ناشی از اجرای این پروژه ندارد.
+## پروژه‌های شاخص
+
+### اپلیکیشن‌ها
+- **موزیک پلیر ۰۰۰۳ (0003 Music Player):** تجربه ساده، روان و مدرن برای پخش موسیقی
+- **دانلودر داونیکس (Dovnix Downloader):** ابزار سریع برای دانلود محتوا و رسانه
+
+### نرم‌افزارهای کامپیوتر
+- **اسپید تری (Speed Tree):** نرم‌افزار دسکتاپ متمرکز بر سرعت و کارایی
+- **فیلو (Filo):** نرم‌افزار کاربردی و سبک برای مدیریت روزمره روی سیستم
+
+### وب و اتوماسیون
+- **طراحی سایت‌های نمونه:** پیاده‌سازی وب‌سایت‌های مختلف با رابط کاربری مدرن
+- **ربات‌های تلگرام:** ساخت ربات‌های کاربردی برای دانلود، مدیریت و خودکارسازی
+
+---
+
+## راه‌های ارتباطی و لینک‌ها
+
+<div align="center">
+  <a href="https://ali0003.ir">
+    <img src="https://img.shields.io/badge/Website-ali0003.ir-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  <a href="https://github.com/0003-team">
+    <img src="https://img.shields.io/badge/GitHub-0003--team-181717?style=for-the-badge&logo=github&logoColor=white" alt="0003-team" />
+  </a>
+  <a href="https://t.me/Application0003">
+    <img src="https://img.shields.io/badge/Telegram-Application0003-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="https://instagram.com/te0003em">
+    <img src="https://img.shields.io/badge/Instagram-%40te0003em-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:0003team@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0003team%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Status-Building%20Cool%20Things-16a34a?style=flat-square" alt="Building" />
+</div>
